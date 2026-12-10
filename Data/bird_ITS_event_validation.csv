@@ -1,0 +1,4 @@
+state,date,acres_burned,selected_date,date_matches
+CA,2020-08-16,1032700.0,2020-08-16,True
+OR,2012-07-08,558198.3,2012-07-08,True
+WA,2014-07-14,255575.0,2014-07-14,True
