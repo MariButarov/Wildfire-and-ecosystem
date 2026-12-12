@@ -1,4 +1,5 @@
-# Wildfires and Biodiversity: Analyzing Ecological Impacts Across the U.S. West Coast
+# Wildfires and Biodiversity: Analyzing Ecological Impacts Across the U.S. West Coast 2010 - 2025
+
 
 > This project investigates the relationship between wildfire activity and bird observations in California, Oregon, and Washington. By integrating historical wildfire records with eBird observation data, we explore wildfire patterns and changes in reported bird counts before and after selected major wildfire events.
 
@@ -40,9 +41,19 @@ Wildfire-and-ecosystem/
 │   │   ├── California_fires_with_counties.csv
 │   │   └── California_Historic_Fire_Perimeters.csv
 │   ├── hypothesis_test_results/
-│   │   └── bird_ITS_effects.csv│   │   └── bird_ITS_event_validation.csv│   │   └── bird_ITS_metrics.csv│   │   └── bird_ITS_skipped.csv│   │   └── bird_month_coverage.csvttest_results.csv
+│   │   └── bird_ITS_effects.csv
+│   │   └── bird_ITS_event_validation.csv
+│   │   └── bird_ITS_metrics.csv
+│   │   └── bird_ITS_skipped.csv
+│   │   └── bird_month_coverage.csv
+ttest_results.csv
 │   └── tl_2025_us_county/
-│   │   └── tl_2025_us_county.cpg│   │   └──tl_2025_us_county.dbf│   │   └──tl_2025_us_county.prj│   │   └──tl_2025_us_county.shp.ea.iso.xml│   │   └──tl_2025_us_county.shp.iso.xml│   │   └──tl_2025_us_county.shx
+│   │   └── tl_2025_us_county.cpg
+│   │   └──tl_2025_us_county.dbf
+│   │   └──tl_2025_us_county.prj
+│   │   └──tl_2025_us_county.shp.ea.iso.xml
+│   │   └──tl_2025_us_county.shp.iso.xml
+│   │   └──tl_2025_us_county.shx
 ├── Figures/
 │   ├── annual_acres_by_state.png
 │   ├── annual_wildfire_counts.png
@@ -103,6 +114,7 @@ pip install -r requirements.txt
 ---
 
 ## Data
+Data Dictionary: See wildfire_three_state_data_dictionary_expanded.docx for full variable definitions, units, and source descriptions across all processed datasets.
 
 ### Data Sources
 
