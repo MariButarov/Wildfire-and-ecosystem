@@ -17,21 +17,50 @@ This project explores the ecological impacts of increasingly intense wildfires a
 ## Project Structure
 
 ```
+
 Wildfire-and-ecosystem/
+├── Code/
+│   ├── 01_Wildfire_Data_Processing.ipynb
+│   ├── 02_Wildfire_Analysis.ipynb
+│   ├── 03_Wildfire_Bird_Data_Integration_by_state_all_species.ipynb
+│   ├── 04_Wildfire_Biodiversity_Analysis_Updated.ipynb
+│   └── old_files/
 ├── Data/
 │   ├── clean/
-│   └── raw/
-│       ├── California_fires_with_counties.csv
-│       ├── California_Historic_Fire_Perimeters.csv
-│       ├── DNR_Fire_Statistics_2008_-_Present.csv
-│       └── ODF_Fire_Occurrence_2000-2025_20261019.csv
-├── Code/
+│   │   ├── birds_clean.csv
+│   │   ├── Oregon_Fire.csv
+│   │   ├── Washington_Fire.csv
+│   │   ├── west_coast_wildfires_2010_2024.csv
+│   │   ├── wildfire_bird_monthly.csv
+│   │   ├── Wildfires_Birds.csv
+│   │   ├── wildfires_clean.csv
+│   │   ├── wildfires_combined.csv
+│   │   └── wildfires_df.csv
+│   ├── raw/
+│   │   ├── California_fires_with_counties.csv
+│   │   └── California_Historic_Fire_Perimeters.csv
+│   ├── hypothesis_test_results/
+│   │   └── bird_ITS_effects.csv│   │   └── bird_ITS_event_validation.csv│   │   └── bird_ITS_metrics.csv│   │   └── bird_ITS_skipped.csv│   │   └── bird_month_coverage.csvttest_results.csv
+│   └── tl_2025_us_county/
+│   │   └── tl_2025_us_county.cpg│   │   └──tl_2025_us_county.dbf│   │   └──tl_2025_us_county.prj│   │   └──tl_2025_us_county.shp.ea.iso.xml│   │   └──tl_2025_us_county.shp.iso.xml│   │   └──tl_2025_us_county.shx
+├── Figures/
+│   ├── annual_acres_by_state.png
+│   ├── annual_wildfire_counts.png
+│   ├── california_mean_acres.png
+│   ├── combined_annual_acres.png
+│   ├── general_cause_proportions.png
+│   ├── mean_annual_acres.png
+│   ├── mean_annual_cause_counts.png
+│   ├── monthly_wildfire_counts.png
+│   ├── oregon_mean_acres.png
+│   ├── ttest_results.csv
+│   └── washington_mean_acres.png
 ├── Reports/
+│   ├── Wildfire & Ecosystem Presentation - Google Slides.pdf
+│   └── Wildfire_and_ecosystem_report.pdf
+├── README.md
 ├── requirements.txt
-├── .gitignore
-├── LICENSE
-└── README.md
-```
+└── wildfire_three_state_data_dictionary_expanded.docx
 
 ---
 
@@ -191,6 +220,3 @@ All third-party datasets are subject to their respective providers' licensing an
 
 This project was created as a final project for DATA 5100 – Foundations of Data Science at Seattle University. We acknowledge the organizations that provide wildfire and bird observation datasets, making this research possible.
 
-In addition to course materials, the following resource was referenced:
-
-- Some modified code was adapted from the [GeeksforGeeks Geopy Tutorial](https://www.geeksforgeeks.org/python/find-the-location-with-specified-latitude-and-longitude-using-python/).
