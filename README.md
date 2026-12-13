@@ -130,6 +130,25 @@ Data Dictionary: See wildfire_three_state_data_dictionary_expanded.docx for full
 
 **Bird Observation Data:** [eBird](https://ebird.org/home)
 
+### Large Dataset Access
+
+Due to GitHub's file size limitations, some of the raw
+datasets required for this project are hosted externally
+on Dropbox.
+
+[Download large datasets from Dropbox](https://www.dropbox.com/scl/fo/mimhe8tvjq38wn622xmqe/ADYp-eQjgdleFcQsbgC69KY?rlkey=dn0tfn1ho1jkhk1ymavmfpfoh&st=tuy3u91w&dl=0)
+
+To reproduce the complete analysis:
+
+1. Download the datasets from the link above.
+2. Extract any compressed files.
+3. Place the datasets in the `Data/` directory, preserving
+   their original filenames and folder structure.
+4. Run the notebooks in the `Code/` directory in numerical order.
+
+These datasets are excluded from version control due to
+their size.
+
 ### Description
 
 The project combines historical wildfire records from state and federal agencies with bird observation data from eBird across California, Oregon, and Washington. The datasets include wildfire dates, locations, causes, burned acreage, bird species, and reported observation counts.
