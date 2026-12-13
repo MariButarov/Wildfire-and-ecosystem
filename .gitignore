@@ -1,18 +1,8 @@
-Data/California_Historic_Fire_Perimeters_-4891938132824355098.geojson
-
+# System files
 .DS_Store
 .ipynb_checkpoints/
 
 # Large original datasets
-Data/California_Historic_Fire_Perimeters_-4891938132824355098.geojson
-Data/tl_2025_us_county/tl_2025_us_county.shp
-Data/Data 2/FPA_FOD_20260615.gpkg
-
-# Large wildfire datasets
-Data/clean/California_Historic_Fire_Perimeters_-4891938132824355098.geojson
-Data/clean/FPA_FOD_20260615.gpkg
-
-# Large wildfire datasets
-Data/FPA_FOD_20260615.gpkg
-Data/*.geojson
-Data/tl_2025_us_county/
+**/California_Historic_Fire_Perimeters_-4891938132824355098.geojson
+**/FPA_FOD_20260615.gpkg
+**/tl_2025_us_county/
